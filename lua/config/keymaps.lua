@@ -45,3 +45,6 @@ vim.keymap.set("n", "<leader>rd", ":RDocument<CR>", { desc = "Rebuild documentat
 vim.keymap.set("n", "<leader>rf", function()
     require("conform").format({ async = true })
 end, { desc = "Format buffer" })
+
+-- Aerial
+vim.keymap.set("n", "<leader>a", "<cmd>AerialToggle!<CR>")

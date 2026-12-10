@@ -13,4 +13,5 @@ return {
   require("plugins.otter"),
   require("plugins.iron"),
   require("plugins.quarto"),
+  require("plugins.aerial"),
 }
